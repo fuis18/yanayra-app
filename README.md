@@ -1,4 +1,16 @@
-# Dependencias
+# Yanayra Tauri App
+
+Aplicación de escritorio construida con **React + Vite + Tailwind + Tauri + Bun**.
+
+## 🧱 Stack
+- React + TypeScript
+- Vite
+- TailwindCSS + shadcn/ui
+- Tauri (Rust)
+- Bun
+
+
+## Dependencias
 
 ```sh
 bun create vite Yanayra --template react-ts
