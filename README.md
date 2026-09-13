@@ -2,13 +2,15 @@
 
 Aplicación de escritorio construida con **React + Vite + Tailwind + Tauri + Bun**.
 
+<![Screenshot](./assets/img-yanaira.png)
+
 ## 🧱 Stack
+
 - React + TypeScript
 - Vite
 - TailwindCSS + shadcn/ui
 - Tauri (Rust)
 - Bun
-
 
 ## Dependencias
 
@@ -24,7 +26,7 @@ bun add -D shadcn-ui
 bun add react-hook-form zod
 ```
 
-***vite.config.ts***
+_**vite.config.ts**_
 
 ```ts
 import react from "@vitejs/plugin-react";
@@ -32,12 +34,12 @@ import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vite";
 
 export default defineConfig({
-	plugins: [react(),tailwindcss()],
-	resolve: {
-		alias: {
-			"@": "/src",
-		},
-	},
+  plugins: [react(), tailwindcss()],
+  resolve: {
+    alias: {
+      "@": "/src",
+    },
+  },
 });
 ```
 
